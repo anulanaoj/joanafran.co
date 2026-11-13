@@ -678,6 +678,18 @@
           ]
         }
       ]
+    },
+    "project-17": {
+      "title": "the space between my legs",
+      "meta": "",
+      "sections": [
+        {
+          "label": "",
+          "type": "pdf",
+          "showPdfLinks": false,
+          "src": "projects/writing/the-space-between-my-legs.pdf"
+        }
+      ]
     }
   }
 }

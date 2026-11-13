@@ -280,6 +280,16 @@ body.menu-accessed .selected-work-item.active {
     color-scheme: light;
 }
 
+#project-17 .layout-pdf {
+    width: 100%;
+    height: 100vh;
+}
+
+#project-17 .project-pdf {
+    width: 100%;
+    height: 100%;
+}
+
 .project-pdf-pages {
     position: absolute;
     inset: 0;

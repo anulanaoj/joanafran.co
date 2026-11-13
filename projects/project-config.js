@@ -6,11 +6,21 @@ window.projectConfig = {
       "sections": [
         {
           "label": "",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 5,
-          "path": "projects/1"
+          "type": "single",
+          "media": [
+            {
+              "src": "projects/1/makingpart_graciosa-1.jpg",
+              "caption": ""
+            },
+            {
+              "src": "projects/1/makingpart_graciosa-2.jpg",
+              "caption": ""
+            },
+            {
+              "src": "projects/1/makingpart_graciosa-3.jpg",
+              "caption": ""
+            }
+          ]
         }
       ]
     },
@@ -720,33 +730,9 @@ window.projectConfig = {
             { "src": "projects/15/geral -33.jpg", "caption": ""},
             { "src": "projects/15/geral -10.jpg", "caption": ""},
             { "src": "projects/15/geral -11.jpg", "caption": ""},
-            { "src": "projects/15/geral -12.jpg", "caption": ""},
-            { "src": "projects/15/geral -32.jpg", "caption": ""}
+            { "src": "projects/15/geral -32.jpg", "caption": ""},
+            { "src": "projects/15/geral -12.jpg", "caption": ""}
           ]
-        },
-         {
-          "label": "",
-          "type": "grid",
-          "description": "writings starting from february, ending in september, were compiled into a book. the space between my legs was chewed over through finding *or starting to find* my hand's way in writing.\n\nthe document is open to be accessed by anyone. if you'd like a physical copy and support my practice, do send me an email.",
-          "layoutGroup": "book-pdf",
-                    "keepGridOnMobile": true,
-          "lightboxOnMobile": true,
-          "squareGrid": true,
-          "columns": 3,
-
-          "media": [
-            {"src": "projects/15/book-1.jpg", "caption": ""},
-            {"src": "projects/15/book-2.jpg", "caption": ""},
-            {"src": "projects/15/book-3.jpg", "caption": ""},
-            { "src": "projects/15/books1.jpeg", "caption": ""},
-            { "src": "projects/15/books2.jpeg", "caption": ""}
-          ]
-        },
-        {
-          "label": "",
-          "type": "pdf",
-          "layoutGroup": "book-pdf",
-          "src": "bookfile2026..pdf"
         },
         {
           "label": "",
@@ -821,6 +807,18 @@ window.projectConfig = {
           ]
         }
       ]
-      }
+      },
+    "project-17": {
+      "title": "the space between my legs",
+      "meta": "",
+      "sections": [
+        {
+          "label": "",
+          "type": "pdf",
+          "showPdfLinks": false,
+          "src": "projects/writing/the-space-between-my-legs.pdf"
+        }
+      ]
+    }
   }
 };

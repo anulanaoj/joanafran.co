@@ -47,6 +47,7 @@ export async function initializePdfViewer(viewer, source) {
 			const element = document.createElement('div');
 			element.className = 'project-pdf-page';
 			element.style.aspectRatio = `${baseViewport.width} / ${baseViewport.height}`;
+			element.style.width = `min(100%, ${baseViewport.width}px)`;
 
 			const canvas = document.createElement('canvas');
 			canvas.className = 'project-pdf-canvas';

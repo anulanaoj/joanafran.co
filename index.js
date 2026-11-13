@@ -429,13 +429,15 @@ function renderProjectSection(section, mediaIndex) {
 		nextButton.textContent = 'next';
 		nextButton.setAttribute('aria-label', 'Next page');
 
-		const downloadLink = document.createElement('a');
-		downloadLink.className = 'project-pdf-control';
-		downloadLink.href = section.src;
-		downloadLink.download = '';
-		downloadLink.textContent = 'download';
-
-		toolbar.append(previousButton, pageCount, nextButton, downloadLink);
+		toolbar.append(previousButton, pageCount, nextButton);
+		if (section.showPdfLinks !== false) {
+			const downloadLink = document.createElement('a');
+			downloadLink.className = 'project-pdf-control';
+			downloadLink.href = section.src;
+			downloadLink.download = '';
+			downloadLink.textContent = 'download';
+			toolbar.appendChild(downloadLink);
+		}
 
 		const pagesContainer = document.createElement('div');
 		pagesContainer.className = 'project-pdf-pages';
@@ -444,13 +446,15 @@ function renderProjectSection(section, mediaIndex) {
 		pdfViewer.append(toolbar, pagesContainer);
 		sectionElement.appendChild(pdfViewer);
 
-		const pdfLink = document.createElement('a');
-		pdfLink.className = 'project-pdf-link';
-		pdfLink.href = section.src;
-		pdfLink.target = '_blank';
-		pdfLink.rel = 'noopener';
-		pdfLink.textContent = 'open pdf';
-		sectionElement.appendChild(pdfLink);
+		if (section.showPdfLinks !== false) {
+			const pdfLink = document.createElement('a');
+			pdfLink.className = 'project-pdf-link';
+			pdfLink.href = section.src;
+			pdfLink.target = '_blank';
+			pdfLink.rel = 'noopener';
+			pdfLink.textContent = 'open pdf';
+			sectionElement.appendChild(pdfLink);
+		}
 
 		return sectionElement;
 	}
