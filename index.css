@@ -226,7 +226,7 @@ body.menu-accessed .selected-work-item.active {
 
 .project-container {
     width: 100%;
-    padding: 0 2em 2em 2em;
+    padding: 0 calc(0vw + 2em) 0em calc(20vw + 2em);
     align-items: flex-start;
 }
 
@@ -366,7 +366,7 @@ body.menu-accessed .selected-work-item.active {
     line-height: 1.6;
     margin-bottom: 1em;
     width: 40vw;
-    margin-left: 20vw;
+    margin-left: 0;
     font-family: averiaserif, serif;
 }
 
@@ -910,12 +910,19 @@ body.menu-accessed .selected-work-item.active {
 .layout-single { margin-bottom: 7em; }
 .layout-carousel { margin-bottom: 7em; }
 
+#project-15 .carousel-container {
+    margin: 0;
+    width: min(100%, 50vw);
+}
+
 #project-15 .project-section-group {
     display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.5em;
     align-items: start;
+    width: 100%;
     margin-bottom: 7em;
+    container-type: inline-size;
 }
 
 #project-15 .project-section-group > .project-section {
@@ -923,8 +930,17 @@ body.menu-accessed .selected-work-item.active {
     margin-bottom: 0;
 }
 
-#project-15 .project-section-group .layout-grid .project-media {
+#project-15 .project-section-group .layout-grid.square-grid .project-media {
     width: 100%;
+}
+
+@media (min-width: 881px) {
+    #project-15 .project-section-group .layout-grid.square-grid .project-media {
+        width: calc(0.75 * min(50vw, (100cqi - 1.5em) * 1.2 / 2.2) - 14em);
+        gap: 0;
+        margin: 4em;
+        margin-top: 5em;
+    }
 }
 
 #project-15 .project-section-group .project-pdf {
@@ -985,6 +1001,7 @@ body.menu-accessed .selected-work-item.active {
         grid-template-columns: minmax(0, 1fr);
         gap: 1em;
     }
+
 
     #project-15 .project-section-group .project-pdf {
         width: calc(100% - 10em);

@@ -540,27 +540,6 @@ window.projectConfig = {
               "caption": ""
             }
           ]
-        },
-        {
-          "label": "",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 5,
-          "media": [
-            {
-              "src": "projects/11/two_outlined_bodies-2.jpg",
-              "caption": ""
-            },
-            {
-              "src": "projects/11/two_outlined_bodies-3.jpg",
-              "caption": ""
-            },
-            {
-              "src": "projects/11/two_outlined_bodies-4.jpg",
-              "caption": ""
-            }
-          ]
         }
       ]
     },
@@ -679,24 +658,14 @@ window.projectConfig = {
       "title": "",
       "meta": "",
       "sections": [
+      
         {
           "label": "2026, Villa de Bank, Enschede",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 3,
-          "aboveHeader": true,
-          "media": [
-            { "src": "projects/15/geral -55.jpg", "caption": "" },
-            { "src": "projects/15/geral -56.jpg", "caption": "" }
-          ]
-        },
-        {
-          "label": "",
           "description": "twenty-eight day period working and living at the villa, thinking of the space between my, subsequently your, legs.",
           "type": "single",
           "keepGridOnMobile": true,
           "aboveHeader": true,
+          "layoutGroup": "project-15-intro",
           "media": [
             
             { "src": "projects/15/geral -31.jpg", "caption": "" }
@@ -704,17 +673,13 @@ window.projectConfig = {
         },
         {
           "label": "",
-          "type": "grid",
+          "type": "carousel",
           "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 7,
+          "aboveHeader": true,
           "media": [
             { "src": "projects/15/geral -01.jpg", "caption": ""},            
-            { "src": "projects/15/geral -14.jpg", "caption": ""},
             { "src": "projects/15/geral -16.jpg", "caption": ""},
             { "src": "projects/15/geral -03.jpg", "caption": ""},
-            { "src": "projects/15/geral -17.jpg", "caption": ""},
-            { "src": "projects/15/geral -18.jpg", "caption": ""},
             { "src": "projects/15/geral -04.jpg", "caption": ""},
             { "src": "projects/15/geral -05.jpg", "caption": ""},
             { "src": "projects/15/geral -20.jpg", "caption": ""},
@@ -724,13 +689,9 @@ window.projectConfig = {
             { "src": "projects/15/geral -22.jpg", "caption": ""},
             { "src": "projects/15/geral -06.jpg", "caption": ""},
             { "src": "projects/15/geral -09.jpg", "caption": ""},
-            { "src": "projects/15/geral -28.jpg", "caption": ""},
             { "src": "projects/15/geral -08.jpg", "caption": ""},
             { "src": "projects/15/geral -13.jpg", "caption": ""},
-            { "src": "projects/15/geral -33.jpg", "caption": ""},
             { "src": "projects/15/geral -10.jpg", "caption": ""},
-            { "src": "projects/15/geral -11.jpg", "caption": ""},
-            { "src": "projects/15/geral -32.jpg", "caption": ""},
             { "src": "projects/15/geral -12.jpg", "caption": ""}
           ]
         },
@@ -775,6 +736,17 @@ window.projectConfig = {
         },
         {
           "label": "",
+          "type": "grid",
+          "keepGridOnMobile": true,
+          "squareGrid": true,
+          "columns": 3,
+          "media": [
+            { "src": "projects/15/geral -55.jpg", "caption": "" },
+            { "src": "projects/15/geral -56.jpg", "caption": "" }
+          ]
+        },
+        {
+          "label": "",
           "type": "single",
           "marginTop": "0em",
           "keepGridOnMobile": true,
@@ -795,10 +767,8 @@ window.projectConfig = {
       "sections": [
         {
           "label": "",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 5,
+          "type": "single",
+          
           "description": "",
           "media": [
             {"src": "projects/16/Screenshot 2026-09-28 160322.png", "caption": "", "link": "https://youtu.be/gAoKnn9-vAc" },
