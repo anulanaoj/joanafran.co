@@ -787,6 +787,10 @@ body.menu-accessed .selected-work-item.active {
         padding: 0 1.4em 1.4em 1.4em;
     }
 
+    .cv-content {
+        padding: 0 1.4em 1.4em;
+    }
+
     .layout-grid .project-media {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-flow: row;
