@@ -859,6 +859,71 @@ function setupProjectToggles() {
     });
 }
 
+function setupCvToggle() {
+	const cvLink = document.getElementById('cv-link');
+	const cvContainer = document.getElementById('cv-container');
+	if (!cvLink || !cvContainer) {
+		return;
+	}
+
+	let cvLoadPromise = null;
+
+	function loadCv() {
+		if (!cvLoadPromise) {
+			cvLoadPromise = fetch(cvLink.getAttribute('href'))
+				.then((response) => {
+					if (!response.ok) {
+						throw new Error(`Failed to load CV: ${response.status}`);
+					}
+					return response.text();
+				})
+				.then((html) => {
+					const doc = new DOMParser().parseFromString(html, 'text/html');
+					cvContainer.innerHTML = `<div class="cv-content">${doc.body.innerHTML}</div>`;
+				})
+				.catch((error) => {
+					cvLoadPromise = null;
+					console.error(error);
+				});
+		}
+		return cvLoadPromise;
+	}
+
+	function hideCv() {
+		cvContainer.classList.remove('active');
+		cvLink.classList.remove('active');
+		if (!document.querySelector('.project-container.active')) {
+			document.body.classList.remove('menu-accessed');
+		}
+	}
+
+	cvLink.addEventListener('click', async function(event) {
+		event.preventDefault();
+		if (cvContainer.classList.contains('active')) {
+			hideCv();
+			return;
+		}
+
+		document.querySelectorAll('.project-container.active').forEach(section => section.classList.remove('active'));
+		document.querySelectorAll('.selected-work-item.active').forEach(link => link.classList.remove('active'));
+		document.body.classList.add('menu-accessed');
+
+		await loadCv();
+		cvContainer.classList.add('active');
+		cvLink.classList.add('active');
+	});
+
+	document.addEventListener('click', function(event) {
+		if (!cvContainer.classList.contains('active')) {
+			return;
+		}
+		if (cvContainer.contains(event.target) || cvLink.contains(event.target)) {
+			return;
+		}
+		hideCv();
+	});
+}
+
 function setupArchiveMenu() {
 	const archiveToggleLink = document.getElementById('archive-toggle-link');
 	const archiveList = document.getElementById('archive-list');
@@ -934,6 +999,7 @@ setupSectionToggles();
 setupImageLightbox();
 initializeProjectRendering();
 setupProjectToggles();
+setupCvToggle();
 setupArchiveMenu();
 setupNewsletterToggle();
 setupHomeReset();

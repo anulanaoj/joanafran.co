@@ -224,6 +224,15 @@ body.menu-accessed .selected-work-item.active {
     align-items: flex-start;
 }
 
+.cv-content {
+    width: 100%;
+    padding: 0 calc(0vw + 2em) 0em calc(20vw + 2em);
+    font-size: 1em;
+    line-height: 1.5em;
+    white-space: pre-line;
+    color: #000000;
+}
+
 .project-container {
     width: 100%;
     padding: 0 calc(0vw + 2em) 0em calc(20vw + 2em);
