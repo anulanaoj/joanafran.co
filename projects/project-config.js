@@ -2,22 +2,32 @@ window.projectConfig = {
   "projects": {
     "project-1": {
       "title": "",
-      "meta": "2021, <br> being together with the landscape, attempting to be part of it as a stone is.",
+      "meta": "",
       "sections": [
         {
-          "label": "",
-          "type": "single",
+          "label": "2021",
+          "type": "carousel",
           "media": [
             {
-              "src": "projects/1/makingpart_graciosa-1.jpg",
+              "src": "projects/1/graciosa/makingpart_graciosa-1.jpg",
               "caption": ""
             },
             {
-              "src": "projects/1/makingpart_graciosa-2.jpg",
+              "src": "projects/1/graciosa/makingpart_graciosa-2.jpg",
               "caption": ""
             },
             {
-              "src": "projects/1/makingpart_graciosa-3.jpg",
+              "src": "projects/1/graciosa/makingpart_graciosa-3.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "label": "2024",
+          "type": "carousel",
+          "media": [
+            {
+              "src": "projects/1/tenerife/interacting trf-18.jpg",
               "caption": ""
             }
           ]
@@ -63,18 +73,17 @@ window.projectConfig = {
     },
     "project-3": {
       "title": "",
-      "meta": "2024, +SIGN, Groningen.<br>occupying an empty project space.",
+      "meta": "",
       "sections": [
         {
-          "label": "",
+          "label": "2026, de ateliers, amsterdam",
           "type": "single",
-          "description": "<br><br>a special thank you to Marie-Jeanne & Ron for allowing their space to be occupied, as i interpreted a body<br>as an object<br>as an artwork.",
-          "media": [
-            {
-              "src": "projects/3/plussign low quality -1.jpg",
-              "caption": ""
-            }
-          ]
+          "path": "projects/3/deateliers"
+        },
+        {
+          "label": "2024, sign projectspace, groningen",
+          "type": "single",
+          "path": "projects/3/sign"
         }
       ]
     },
@@ -756,7 +765,7 @@ window.projectConfig = {
             { "src": "projects/15/Logo_horizontal_black.png", "caption": "", "width": "20%", "lightbox": false }
           ]
         }
-        
+
         
       ]
     },
@@ -787,6 +796,27 @@ window.projectConfig = {
           "type": "pdf",
           "showPdfLinks": false,
           "src": "projects/writing/the-space-between-my-legs.pdf"
+        }
+      ]
+    },
+    "project-18": {
+      "title": "",
+      "meta": "",
+      "sections": [
+        {
+          "label": "2026",
+          "type": "grid",
+          "path": "projects/18/ribeiragrande"
+        },
+        {
+          "label": "2025",
+          "type": "grid",
+          "path": "projects/18/setecidades"
+        },
+        {
+          "label": "2025",
+          "type": "grid",
+          "path": "projects/18/casadebanho"
         }
       ]
     }

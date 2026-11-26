@@ -6,8 +6,31 @@
       "sections": [
         {
           "label": "",
-          "type": "grid",
-          "path": "projects/1"
+          "type": "single",
+          "media": [
+            {
+              "src": "projects/1/graciosa/makingpart_graciosa-1.jpg",
+              "caption": ""
+            },
+            {
+              "src": "projects/1/graciosa/makingpart_graciosa-2.jpg",
+              "caption": ""
+            },
+            {
+              "src": "projects/1/graciosa/makingpart_graciosa-3.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "label": "",
+          "type": "single",
+          "media": [
+            {
+              "src": "projects/1/tenerife/interacting trf-18.jpg",
+              "caption": ""
+            }
+          ]
         }
       ]
     },
@@ -688,6 +711,27 @@
           "type": "pdf",
           "showPdfLinks": false,
           "src": "projects/writing/the-space-between-my-legs.pdf"
+        }
+      ]
+    },
+    "project-18": {
+      "title": "interactions",
+      "meta": "",
+      "sections": [
+        {
+          "label": "",
+          "type": "grid",
+          "path": "projects/18/casadebanho"
+        },
+        {
+          "label": "",
+          "type": "grid",
+          "path": "projects/18/ribeiragrande"
+        },
+        {
+          "label": "",
+          "type": "grid",
+          "path": "projects/18/setecidades"
         }
       ]
     }

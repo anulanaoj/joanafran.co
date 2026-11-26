@@ -1,8 +1,11 @@
 window.generatedProjectMediaIndex = {
-  "projects/1": [
-    "projects/1/makingpart_graciosa-1.jpg",
-    "projects/1/makingpart_graciosa-2.jpg",
-    "projects/1/makingpart_graciosa-3.jpg"
+  "projects/1/graciosa": [
+    "projects/1/graciosa/makingpart_graciosa-1.jpg",
+    "projects/1/graciosa/makingpart_graciosa-2.jpg",
+    "projects/1/graciosa/makingpart_graciosa-3.jpg"
+  ],
+  "projects/1/tenerife": [
+    "projects/1/tenerife/interacting trf-18.jpg"
   ],
   "projects/10": [
     "projects/10/gothroughmegothroughyou_2025-1.jpg",
@@ -81,6 +84,8 @@ window.generatedProjectMediaIndex = {
     "projects/15/geral -31.jpg",
     "projects/15/geral -32.jpg",
     "projects/15/geral -33.jpg",
+    "projects/15/geral -55.jpg",
+    "projects/15/geral -56.jpg",
     "projects/15/Screenshot 2026-09-30 104021.png",
     "projects/15/Screenshot 2026-09-29 120832.png",
     "projects/15/Screenshot 2026-09-29 120851.png",
@@ -430,6 +435,33 @@ window.generatedProjectMediaIndex = {
     "projects/16/Screenshot 2026-09-28 160322.png",
     "projects/16/Screenshot 2026-09-28 160603.png"
   ],
+  "projects/18/casadebanho": [
+    "projects/18/casadebanho/casadebanho-1.jpg",
+    "projects/18/casadebanho/casadebanho-2.jpg",
+    "projects/18/casadebanho/casadebanho-3.jpg",
+    "projects/18/casadebanho/casadebanho-4.jpg"
+  ],
+  "projects/18/ribeiragrande": [
+    "projects/18/ribeiragrande/ribeira grande-1.jpg",
+    "projects/18/ribeiragrande/ribeira grande-2.jpg"
+  ],
+  "projects/18/setecidades": [
+    "projects/18/setecidades/setecidades-1.jpg",
+    "projects/18/setecidades/setecidades-2.jpg",
+    "projects/18/setecidades/setecidades-3.jpg",
+    "projects/18/setecidades/setecidades-4.jpg",
+    "projects/18/setecidades/setecidades-5.jpg",
+    "projects/18/setecidades/setecidades-6.jpg",
+    "projects/18/setecidades/setecidades-7.jpg",
+    "projects/18/setecidades/setecidades-8.jpg",
+    "projects/18/setecidades/setecidades-9.jpg",
+    "projects/18/setecidades/setecidades-10.jpg",
+    "projects/18/setecidades/setecidades-11.jpg",
+    "projects/18/setecidades/setecidades-12.jpg",
+    "projects/18/setecidades/setecidades-13.jpg",
+    "projects/18/setecidades/setecidades-14.jpg",
+    "projects/18/setecidades/setecidades-15.jpg"
+  ],
   "projects/2": [
     "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_1.jpg",
     "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_2.jpg",
@@ -438,12 +470,11 @@ window.generatedProjectMediaIndex = {
     "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_5.jpg",
     "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_6.jpg"
   ],
-  "projects/3": [
-    "projects/3/plussign low quality -1.jpg",
-    "projects/3/plussign low quality -6.jpg"
+  "projects/3/deateliers": [
+    "projects/3/deateliers/deateliers-1.jpg"
   ],
-  "projects/4": [
-    "projects/4/interacting trf-18.jpg"
+  "projects/3/sign": [
+    "projects/3/sign/plussign low quality -1.jpg"
   ],
   "projects/5": [
     "projects/5/ingrainme-1.png",
