@@ -437,9 +437,13 @@ window.generatedProjectMediaIndex = {
   ],
   "projects/18/casadebanho": [
     "projects/18/casadebanho/casadebanho-1.jpg",
-    "projects/18/casadebanho/casadebanho-2.jpg",
-    "projects/18/casadebanho/casadebanho-3.jpg",
-    "projects/18/casadebanho/casadebanho-4.jpg"
+    "projects/18/casadebanho/casadebanho-2.jpg"
+  ],
+  "projects/18/parkinglot": [
+    "projects/18/parkinglot/parkinglot2025-1.jpg",
+    "projects/18/parkinglot/parkinglot2025-2.jpg",
+    "projects/18/parkinglot/parkinglot2025-3.jpg",
+    "projects/18/parkinglot/parkinglot2025-4.jpg"
   ],
   "projects/18/ribeiragrande": [
     "projects/18/ribeiragrande/ribeira grande-1.jpg",

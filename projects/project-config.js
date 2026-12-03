@@ -811,12 +811,17 @@ window.projectConfig = {
         {
           "label": "2025",
           "type": "grid",
-          "path": "projects/18/setecidades"
-        },
+          "path": "projects/18/parkinglot"
+        },    
         {
           "label": "2025",
           "type": "grid",
           "path": "projects/18/casadebanho"
+        },
+        {
+          "label": "2025",
+          "type": "grid",
+          "path": "projects/18/setecidades"
         }
       ]
     }

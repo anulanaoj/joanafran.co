@@ -731,6 +731,11 @@
         {
           "label": "",
           "type": "grid",
+          "path": "projects/18/parkinglot"
+        },
+        {
+          "label": "",
+          "type": "grid",
           "path": "projects/18/setecidades"
         }
       ]
