@@ -440,8 +440,6 @@ window.generatedProjectMediaIndex = {
     "projects/18/casadebanho/casadebanho-2.jpg"
   ],
   "projects/18/parkinglot": [
-    "projects/18/parkinglot/parkinglot2025-1.jpg",
-    "projects/18/parkinglot/parkinglot2025-2.jpg",
     "projects/18/parkinglot/parkinglot2025-3.jpg",
     "projects/18/parkinglot/parkinglot2025-4.jpg"
   ],
