@@ -571,7 +571,7 @@ function renderProjectSection(section, mediaIndex) {
 			const imageCaption = typeof fileEntry === 'object' ? fileEntry.caption : null;
 			const imageLink = typeof fileEntry === 'object' && fileEntry.link ? fileEntry.link.trim() : '';
 			const gridPath = typeof fileEntry === 'object' && fileEntry.grid ? fileEntry.grid : '';
-			const lightboxEnabled = !(typeof fileEntry === 'object' && fileEntry.lightbox === false);
+			const lightboxEnabled = section.lightbox !== false && !(typeof fileEntry === 'object' && fileEntry.lightbox === false);
 			const altText = (typeof fileEntry === 'object' && fileEntry.alt) || section.alt || section.label || 'project media';
 			const mediaElement = createMediaElement(filePath, altText);
 
@@ -822,11 +822,47 @@ async function initializeProjectRendering() {
 	});
 }
 
+function activateProject(projectId, link) {
+	const projectSection = document.getElementById(projectId);
+	if (!projectSection) {
+		return false;
+	}
+
+	document.body.classList.add('menu-accessed');
+	document.querySelectorAll('.project-container.active').forEach(section => {
+		if (section !== projectSection) section.classList.remove('active');
+	});
+	document.querySelectorAll('.selected-work-item').forEach(otherLink => otherLink.classList.remove('active'));
+	if (link) {
+		link.classList.add('active');
+	}
+	projectSection.classList.add('active');
+	projectSection.querySelectorAll('.project-pdf-viewer').forEach(loadProjectPdfViewer);
+	projectSection.querySelectorAll('.project-media').forEach(track => {
+		if (typeof track._refreshCarouselControls === 'function') {
+			requestAnimationFrame(() => track._refreshCarouselControls());
+		}
+	});
+	requestAnimationFrame(() => {
+		projectSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+	});
+	return true;
+}
+
+function openProjectFromHash() {
+	const projectId = window.location.hash.substring(1);
+	if (!projectId.startsWith('project-')) {
+		return;
+	}
+	const link = document.querySelector(`.selected-work-item[href="#${projectId}"]`);
+	activateProject(projectId, link);
+}
+
 function setupProjectToggles() {
-    const projectLinks = document.querySelectorAll('.selected-work-item');
-    
-    projectLinks.forEach(link => {
-        link.addEventListener('click', function(e) {
+	const projectLinks = document.querySelectorAll('.selected-work-item');
+
+	projectLinks.forEach(link => {
+		link.addEventListener('click', function(e) {
 			const href = this.getAttribute('href') || '';
 			const projectId = href.startsWith('#') ? href.substring(1) : href;
 
@@ -835,28 +871,13 @@ function setupProjectToggles() {
 			}
 
 			e.preventDefault();
-            const projectSection = document.getElementById(projectId);
+			if (activateProject(projectId, this)) {
+				history.replaceState(null, '', `#${projectId}`);
+			}
+		});
+	});
 
-            if (projectSection) {
-				document.body.classList.add('menu-accessed');
-                document.querySelectorAll('.project-container.active').forEach(section => {
-                    if (section !== projectSection) section.classList.remove('active');
-                });
-                projectLinks.forEach(otherLink => otherLink.classList.remove('active'));
-                this.classList.add('active');
-                projectSection.classList.add('active');
-				projectSection.querySelectorAll('.project-pdf-viewer').forEach(loadProjectPdfViewer);
-                projectSection.querySelectorAll('.project-media').forEach(track => {
-                    if (typeof track._refreshCarouselControls === 'function') {
-                        requestAnimationFrame(() => track._refreshCarouselControls());
-                    }
-                });
-                requestAnimationFrame(() => {
-                    projectSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                });
-            }
-        });
-    });
+	window.addEventListener('hashchange', openProjectFromHash);
 }
 
 function setupCvToggle() {
@@ -985,7 +1006,7 @@ function setupHomeReset() {
 
 setupSectionToggles();
 setupImageLightbox();
-initializeProjectRendering();
+initializeProjectRendering().then(openProjectFromHash);
 setupProjectToggles();
 setupCvToggle();
 setupArchiveMenu();

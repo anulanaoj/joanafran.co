@@ -548,6 +548,11 @@ body.menu-accessed .selected-work-item.active {
     height: 180px;
 }
 
+#project-19 .layout-grid .project-media img {
+    width: calc(100% + 5em);
+    max-width: none;
+}
+
 .layout-single .project-media {
     max-width: min(100%, 50vw);
 }

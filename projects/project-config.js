@@ -825,6 +825,18 @@ window.projectConfig = {
           "path": "projects/18/setecidades"
         }
       ]
+    },
+    "project-19": {
+      "title": "",
+      "meta": "",
+      "sections": [
+        {
+          "label": "2026",
+          "type": "grid",
+          "lightbox": false,
+          "path": "projects/19/handcompositions"
+        }
+      ]
     }
   }
 };

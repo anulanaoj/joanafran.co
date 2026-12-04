@@ -465,7 +465,7 @@ window.generatedProjectMediaIndex = {
     "projects/18/setecidades/setecidades-15.jpg"
   ],
   "projects/19/handcompositions": [
-    "projects/19/handcompositions/handcomposition_1_webs.gif"
+    "projects/19/handcompositions/handcomposition_1_web.gif"
   ],
   "projects/2": [
     "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_1.jpg",
