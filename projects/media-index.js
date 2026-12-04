@@ -440,8 +440,6 @@ window.generatedProjectMediaIndex = {
     "projects/18/casadebanho/casadebanho-2.jpg"
   ],
   "projects/18/parkinglot": [
-    "projects/18/parkinglot/parkinglot2025-1.jpg",
-    "projects/18/parkinglot/parkinglot2025-2.jpg",
     "projects/18/parkinglot/parkinglot2025-3.jpg",
     "projects/18/parkinglot/parkinglot2025-4.jpg"
   ],
@@ -465,6 +463,9 @@ window.generatedProjectMediaIndex = {
     "projects/18/setecidades/setecidades-13.jpg",
     "projects/18/setecidades/setecidades-14.jpg",
     "projects/18/setecidades/setecidades-15.jpg"
+  ],
+  "projects/19/handcompositions": [
+    "projects/19/handcompositions/handcomposition_1_webs.gif"
   ],
   "projects/2": [
     "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_1.jpg",
