@@ -4,6 +4,17 @@ window.projectConfig = {
       "title": "",
       "meta": "",
       "sections": [
+        
+        {
+          "label": "2024",
+          "type": "carousel",
+          "media": [
+            {
+              "src": "projects/1/tenerife/interacting trf-18.jpg",
+              "caption": ""
+            }
+          ]
+        },
         {
           "label": "2021",
           "type": "carousel",
@@ -18,16 +29,6 @@ window.projectConfig = {
             },
             {
               "src": "projects/1/graciosa/makingpart_graciosa-3.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "label": "2024",
-          "type": "carousel",
-          "media": [
-            {
-              "src": "projects/1/tenerife/interacting trf-18.jpg",
               "caption": ""
             }
           ]
