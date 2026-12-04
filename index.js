@@ -83,7 +83,10 @@ function createMediaElement(filePath, altText) {
 	if (videoExtensions.has(extension)) {
 		const video = document.createElement('video');
 		video.src = filePath;
-		video.controls = true;
+		video.controls = false;
+		video.autoplay = true;
+		video.loop = true;
+		video.muted = true;
 		video.preload = 'metadata';
 		video.setAttribute('playsinline', '');
 		return video;

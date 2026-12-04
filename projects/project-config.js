@@ -6,8 +6,8 @@ window.projectConfig = {
       "sections": [
         
         {
-          "label": "2024",
-          "type": "carousel",
+          "label": "2024, tenerife",
+          "type": "single",
           "media": [
             {
               "src": "projects/1/tenerife/interacting trf-18.jpg",
@@ -16,19 +16,11 @@ window.projectConfig = {
           ]
         },
         {
-          "label": "2021",
-          "type": "carousel",
+          "label": "2021, graciosa",
+          "type": "single",
           "media": [
             {
               "src": "projects/1/graciosa/makingpart_graciosa-1.jpg",
-              "caption": ""
-            },
-            {
-              "src": "projects/1/graciosa/makingpart_graciosa-2.jpg",
-              "caption": ""
-            },
-            {
-              "src": "projects/1/graciosa/makingpart_graciosa-3.jpg",
               "caption": ""
             }
           ]
@@ -607,7 +599,7 @@ window.projectConfig = {
         {
           "label": "",
           "type": "single",
-          "description": "<br><br>faço-me presente, pondo uma perna entre as minhas, efeito do acto delimitado pelo braço que me toca e ajuda haver-me,<br><br>dou-te o que me dás, assim somos. passa por mim eu passo por ti, imóvel de braços abertos; sou contigo e tu comigo, vemo-nos, tocamo-nos; o corpo dobra: multiplica e retrai; um bichinho da seda que se abre e veste.",
+          "description": "<br><br>faço-me presente, pondo uma perna entre as minhas, efeito do acto delimitado pelo braço que me toca e ajuda haver-me,<br><br>dou-te o que me dás, assim somos. passa por mim eu passo por ti. o corpo dobra: multiplica e retrai; um bichinho da seda que se abre e veste.",
           "media": [
             {
               "src": "projects/12/amtpeub-1.jpg",
@@ -617,10 +609,17 @@ window.projectConfig = {
         },
         {
           "label": "",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 5,
+          "type": "single",
+          "media": [
+            {
+              "src": "projects/12/amtpeum_web.gif",
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "label": "",
+          "type": "single",
           "media": [
             {
               "src": "projects/12/amtpeub-2.jpg",
@@ -647,21 +646,8 @@ window.projectConfig = {
               "caption": ""
             }
           ]
-        },
-        {
-          "label": "",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 5,
-          "media": [
-            "projects/12/Timeline 1_01_01_44_28.png",
-            "projects/12/Timeline 1_01_02_29_43.png",
-            "projects/12/Timeline 1_01_03_26_09.png",
-            "projects/12/Timeline 1_01_04_39_09.png",
-            "projects/12/Timeline 1_01_08_29_46.png"
-          ]
         }
+        
       ]
     },
     "project-15": {
@@ -685,9 +671,7 @@ window.projectConfig = {
           "label": "",
           "type": "carousel",
           "keepGridOnMobile": true,
-          "aboveHeader": true,
-          "media": [
-            { "src": "projects/15/geral -01.jpg", "caption": ""},            
+          "media": [         
             { "src": "projects/15/geral -16.jpg", "caption": ""},
             { "src": "projects/15/geral -03.jpg", "caption": ""},
             { "src": "projects/15/geral -04.jpg", "caption": ""},
@@ -705,6 +689,27 @@ window.projectConfig = {
             { "src": "projects/15/geral -12.jpg", "caption": ""}
           ]
         },
+        
+        {
+          "label": "",
+          "type": "single",
+          "media": [
+            { "src": "projects/15/videos/tsbml_9_web.mp4", "caption": "" },
+            { "src": "projects/15/videos/tsbml_10_web.mp4", "caption": "" },
+            { "src": "projects/15/videos/tsbml_11_web.mp4", "caption": "" }
+
+          ]
+        },
+        {
+          "label": "",
+          "type": "grid",
+          "keepGridOnMobile": true,
+          "squareGrid": true,
+          "columns": 3,
+          "media": [
+            { "src": "projects/15/7/7-08.jpg", "caption": "", "grid": "projects/15/7", "compactOnMobile": true }
+          ]
+        },
         {
           "label": "",
           "type": "grid",
@@ -717,31 +722,7 @@ window.projectConfig = {
             { "src": "projects/15/3/3-4.jpg", "caption": "", "grid": "projects/15/3" },
             { "src": "projects/15/4/4-05.jpg", "caption": "", "grid": "projects/15/4" },
             { "src": "projects/15/5/5-06.jpg", "caption": "", "grid": "projects/15/5" },
-            { "src": "projects/15/6/6-07.jpg", "caption": "", "grid": "projects/15/6" },
-            { "src": "projects/15/7/7-08.jpg", "caption": "", "grid": "projects/15/7", "compactOnMobile": true }
-          ]
-        },
-        
-        
-        {
-          "label": "",
-          "type": "grid",
-         
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 6,
-          "media": [
-            { "src": "projects/15/Screenshot 2026-09-25 132152.png", "caption": "", "link": "https://youtu.be/9jj1bomIxeE" },
-            { "src": "projects/15/Screenshot 2026-09-27 195457.png", "caption": "", "link": "https://youtu.be/-xD4wmn7dlA" },
-            { "src": "projects/15/Screenshot 2026-09-27 195637.png", "caption": "", "link": "https://youtu.be/z3UQNzPATnE" },
-            { "src": "projects/15/Screenshot 2026-09-25 132224.png", "caption": "", "link": "https://youtu.be/xTXqFwj9AmM" },
-            { "src": "projects/15/Screenshot 2026-09-25 132303.png", "caption": "", "link": "https://youtu.be/rTuY7CJg0aA" },
-            { "src": "projects/15/Screenshot 2026-09-27 195929.png", "caption": "", "link": "https://youtu.be/f1c-deLLvmc" },
-            { "src": "projects/15/Screenshot 2026-09-27 200032.png", "caption": "", "link": "https://youtu.be/_gejDH6SSb4" },
-            { "src": "projects/15/Screenshot 2026-09-27 200109.png", "caption": "", "link": "https://youtu.be/xAZlQSk08CU" },
-            { "src": "projects/15/Screenshot 2026-09-27 200132.png", "caption": "", "link": "https://youtu.be/PJvvr5OMgfk" },
-            { "src": "projects/15/Screenshot 2026-09-27 200524.png", "caption": "", "link": "https://youtu.be/H5I4GCl4d2c" },
-            { "src": "projects/15/Screenshot 2026-09-27 200626.png", "caption": "", "link": "https://youtu.be/NxM02X6_LZs" }
+            { "src": "projects/15/6/6-07.jpg", "caption": "", "grid": "projects/15/6" }
           ]
         },
         {
@@ -781,8 +762,8 @@ window.projectConfig = {
           
           "description": "",
           "media": [
-            {"src": "projects/16/Screenshot 2026-09-28 160322.png", "caption": "", "link": "https://youtu.be/gAoKnn9-vAc" },
-            {"src": "projects/16/Screenshot 2026-09-28 160603.png", "caption": "", "link": "https://youtu.be/ppzgN6NVSXM" }
+            {"src": "projects/16/aaad_1_web.mp4", "caption": "",  },
+            {"src": "projects/16/aaad_2_web.mp4", "caption": "",  }
             
           ]
         }
