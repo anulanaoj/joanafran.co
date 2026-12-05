@@ -16,6 +16,16 @@ window.projectConfig = {
           ]
         },
         {
+          "label": "2022, são miguel",
+          "type": "single",
+          "media": [
+            {
+              "src": "projects/1/smiguel/setecidades.jpg",
+              "caption": ""
+            }
+          ]
+        },
+        {
           "label": "2021, graciosa",
           "type": "single",
           "media": [
@@ -707,16 +717,6 @@ window.projectConfig = {
           "squareGrid": true,
           "columns": 3,
           "media": [
-            { "src": "projects/15/7/7-08.jpg", "caption": "", "grid": "projects/15/7", "compactOnMobile": true }
-          ]
-        },
-        {
-          "label": "",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 3,
-          "media": [
             { "src": "projects/15/1/1-2.jpg", "caption": "", "grid": "projects/15/1" },
             { "src": "projects/15/2/2-3.jpg", "caption": "", "grid": "projects/15/2" },
             { "src": "projects/15/3/3-4.jpg", "caption": "", "grid": "projects/15/3" },
@@ -727,13 +727,9 @@ window.projectConfig = {
         },
         {
           "label": "",
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 3,
+          "type": "single",
           "media": [
-            { "src": "projects/15/geral -55.jpg", "caption": "" },
-            { "src": "projects/15/geral -56.jpg", "caption": "" }
+            { "src": "projects/15/videos/tsbml_5_web.mp4", "caption": "" }
           ]
         },
         {
@@ -804,6 +800,11 @@ window.projectConfig = {
           "label": "2025",
           "type": "grid",
           "path": "projects/18/setecidades"
+        },
+        {
+          "label": "2024",
+          "type": "grid",
+          "path": "projects/18/tenerife"
         }
       ]
     },

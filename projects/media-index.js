@@ -4,6 +4,10 @@ window.generatedProjectMediaIndex = {
     "projects/1/graciosa/makingpart_graciosa-2.jpg",
     "projects/1/graciosa/makingpart_graciosa-3.jpg"
   ],
+  "projects/1/smiguel": [
+    "projects/1/smiguel/aquedutos.jpg",
+    "projects/1/smiguel/setecidades.jpg"
+  ],
   "projects/1/tenerife": [
     "projects/1/tenerife/interacting trf-18.jpg"
   ],
@@ -31,11 +35,7 @@ window.generatedProjectMediaIndex = {
     "projects/12/amtpeub-5.jpg",
     "projects/12/amtpeub-6.jpg",
     "projects/12/amtpeub-7.jpg",
-    "projects/12/Timeline 1_01_03_26_09.png",
-    "projects/12/Timeline 1_01_04_39_09.png",
-    "projects/12/Timeline 1_01_01_44_28.png",
-    "projects/12/Timeline 1_01_02_29_43.png",
-    "projects/12/Timeline 1_01_08_29_46.png"
+    "projects/12/amtpeum_web.gif"
   ],
   "projects/14": [
     "projects/14/Timeline 1_01_04_17_14-3.png",
@@ -431,9 +431,17 @@ window.generatedProjectMediaIndex = {
     "projects/15/7/7-88.jpg",
     "projects/15/7/7-89.jpg"
   ],
+  "projects/15/videos": [
+    "projects/15/videos/tsbml_10_web.mp4",
+    "projects/15/videos/tsbml_11_web.mp4",
+    "projects/15/videos/tsbml_5_web.mp4",
+    "projects/15/videos/tsbml_9_web.mp4"
+  ],
   "projects/16": [
     "projects/16/Screenshot 2026-09-28 160322.png",
-    "projects/16/Screenshot 2026-09-28 160603.png"
+    "projects/16/Screenshot 2026-09-28 160603.png",
+    "projects/16/aaad_1_web.mp4",
+    "projects/16/aaad_2_web.mp4"
   ],
   "projects/18/casadebanho": [
     "projects/18/casadebanho/casadebanho-1.jpg",
@@ -463,6 +471,9 @@ window.generatedProjectMediaIndex = {
     "projects/18/setecidades/setecidades-13.jpg",
     "projects/18/setecidades/setecidades-14.jpg",
     "projects/18/setecidades/setecidades-15.jpg"
+  ],
+  "projects/18/tenerife": [
+    "projects/18/tenerife/WhatsApp-Video-2024-12-20-at-13.15.00_3f61cda5.mp4"
   ],
   "projects/19/handcompositions": [
     "projects/19/handcompositions/handcomposition_1_web.gif",
