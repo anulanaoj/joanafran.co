@@ -79,11 +79,6 @@ window.projectConfig = {
       "meta": "",
       "sections": [
         {
-          "label": "2026, de ateliers, amsterdam",
-          "type": "single",
-          "path": "projects/3/deateliers"
-        },
-        {
           "label": "2024, sign projectspace, groningen",
           "type": "single",
           "path": "projects/3/sign"
