@@ -548,9 +548,13 @@ body.menu-accessed .selected-work-item.active {
     height: 180px;
 }
 
-#project-19 .layout-grid .project-media img {
-    width: 80%;
-    margin-top: 20%;
+#project-19 .layout-grid .project-media {
+    gap: 0;
+}
+
+#project-19 .layout-grid .project-media img, #project-19 .layout-grid .project-media video, #project-19 .layout-grid .project-media gif {
+    width: 100%;
+    margin-top: 0;
 }
 
 .layout-single .project-media {

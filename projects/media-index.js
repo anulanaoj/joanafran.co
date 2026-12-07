@@ -477,8 +477,11 @@ window.generatedProjectMediaIndex = {
   ],
   "projects/19/handcompositions": [
     "projects/19/handcompositions/handcomposition_1_web.gif",
-    "projects/19/handcompositions/handoutline_2_web.gif",
-    "projects/19/handcompositions/handoutline_3_web.gif"
+    "projects/19/handcompositions/handcomposition_2_web.gif",
+    "projects/19/handcompositions/handcomposition_3_web.gif",
+    "projects/19/handcompositions/handcomposition_4_web.mp4",
+    "projects/19/handcompositions/handcomposition_5_web.mp4",
+    "projects/19/handcompositions/handcomposition_6_web.mp4"
   ],
   "projects/2": [
     "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_1.jpg",
