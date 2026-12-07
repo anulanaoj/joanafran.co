@@ -476,9 +476,9 @@ window.generatedProjectMediaIndex = {
     "projects/18/tenerife/WhatsApp-Video-2024-12-20-at-13.15.00_3f61cda5.mp4"
   ],
   "projects/19/handcompositions": [
-    "projects/19/handcompositions/handcomposition_1_web.gif",
-    "projects/19/handcompositions/handcomposition_2_web.gif",
-    "projects/19/handcompositions/handcomposition_3_web.gif",
+    "projects/19/handcompositions/handcomposition_1_web.mp4",
+    "projects/19/handcompositions/handcomposition_2_web.mp4",
+    "projects/19/handcompositions/handcomposition_3_web.mp4",
     "projects/19/handcompositions/handcomposition_4_web.mp4",
     "projects/19/handcompositions/handcomposition_5_web.mp4",
     "projects/19/handcompositions/handcomposition_6_web.mp4"
