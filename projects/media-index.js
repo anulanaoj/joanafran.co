@@ -484,12 +484,25 @@ window.generatedProjectMediaIndex = {
     "projects/19/handcompositions/handcomposition_6_web.mp4"
   ],
   "projects/2": [
-    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_1.jpg",
-    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_2.jpg",
-    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_3.jpg",
-    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_4.jpg",
-    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_5.jpg",
-    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_6.jpg"
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_01.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_02.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_03.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_04.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_05.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_06.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_07.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_08.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_09.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_10.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_11.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_12.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_14.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_15.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_16.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_17.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_18.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_19.jpg",
+    "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_20.jpg"
   ],
   "projects/3/deateliers": [
     "projects/3/deateliers/deateliers-1.jpg"

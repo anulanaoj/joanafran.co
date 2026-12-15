@@ -44,33 +44,7 @@ window.projectConfig = {
         {
           "label": "",
           "type": "single",
-          "media": [
-            {
-              "src": "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_1.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
-          "type": "grid",
-          "keepGridOnMobile": true,
-          "squareGrid": true,
-          "columns": 5,
-          "description": "<br><br><br>Entre o espaço e o lugar existe um corpo<br><br>Apesar da relação de sinonímia que, muitas vezes, se impõe aos vocábulos espaço e lugar, a distância entre ambos é longa e complexa.  É certo que no espaço, seja ele mais ou menos circunscrito, se podem encontrar conformidades métricas, disformidades, predisposições simétricas, isomorfismos, ordenações de perspectiva inusuais, singularidades arquitectónicas, contudo, estas características não conseguem explicar a energia do lugar. O lugar insinua-se nas emoções, nas sensações, nos afectos e afecções que surgem da presença relacional entre um corpo e um determinado espaço.  Em de dentro de, Joana Franco faz uso do seu corpo, como matéria e possibilidade, para ensaiar acções, gestos e composições, que documenta para depois transformar e reconfigurar imageticamente. Nestes ensaios, que partem da representação e confirmação subjectiva, constrói-se um elo indissociável entre o individual e o espacial. <br>A obra é, por isso, a confirmação do ser a partir do estar. Estes dois predicados assumem-se, na sua simultaneidade e convergência, enquanto eixos elementares dos gestos criativos da artista. Não será um acaso o facto de em diversas línguas – tomem-se como exemplos (óbvios) o francês e o inglês – ser e estar coincidam semanticamente. O conhecimento e intenção plástica do corpo são (con)figurados pela acção performativa, num território que surge enquanto instância de reflexão: reflexo do corpo e consciência crítica do seu movimento. A artista constrói e habita um lugar que (a) incorpora, através de inscrições que são continuidade emocional, sensorial, plástica e afectiva da sua presença.<br>Uma estrutura cúbica – um ninho ou refúgio uterino – é construída por Joana Franco sobre um campo visual binómico interior/exterior, positivo/negativo que exige um ser e estar simultâneos. Cria-se uma conexão entre o dentro e o fora deste cubo a partir de uma experiência viva e vivida pela artista que habitou esta estrutura, durante vários dias. Nesse período, este espaço funcionou enquanto área e matéria de execução, permitindo a formulação de uma linguagem visual que traduz o intangível da experiência criativa. A inscrição e acção do seu corpo nas diversas superfícies do cubo manifesta-se num espectro plástico múltiplo que convoca o vídeo, a fotografia, a escultura-instalação, o desenho e a pintura, montante e a jusante da obra. <br>De dentro de propõe uma experiência fenomenológica dos sentidos, em que a relação entre corpo e espaço constitui um lugar.  O lugar é espaço liberto dos limites da materialidade física, contendo uma potência transformante e libertadora. A obra acontece numa ordem de empatia que não resulta da adição aritmética de elementos visuais e acções performativas: cada termo multiplica o anterior. Todas as suas dimensões são convocadas para, num estranho equilíbrio, se produzir um significado conjunto. É, assim, que no (re)conhecimento de um corpo que habita, Joana Franco percorre a distância entre o espaço e o lugar. <br><br>Ana Cristina Cachola<br>Julho de 2021",
-          "media": [
-            {
-              "src": "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_2.jpg",
-              "caption": ""
-            },
-            {
-              "src": "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_3.jpg",
-              "caption": ""
-            },
-            {
-              "src": "projects/2/W_T21_JoanaFrancoFinais_MarianaLopes_4.jpg",
-              "caption": ""
-            }
-          ]
+          "path": "projects/2"
         }
       ]
     },
@@ -668,14 +642,11 @@ window.projectConfig = {
           "aboveHeader": true,
           "layoutGroup": "project-15-intro",
           "media": [
-            
-            { "src": "projects/15/geral -31.jpg", "caption": "" }
           ]
         },
         {
           "label": "",
-          "type": "carousel",
-          "keepGridOnMobile": true,
+          "type": "single",
           "media": [         
             { "src": "projects/15/geral -16.jpg", "caption": ""},
             { "src": "projects/15/geral -03.jpg", "caption": ""},
@@ -683,6 +654,7 @@ window.projectConfig = {
             { "src": "projects/15/geral -05.jpg", "caption": ""},
             { "src": "projects/15/geral -20.jpg", "caption": ""},
             { "src": "projects/15/geral -19.jpg", "caption": ""},
+            { "src": "projects/15/geral -31.jpg", "caption": ""},
             { "src": "projects/15/geral -07.jpg", "caption": ""},
             { "src": "projects/15/geral -24.jpg", "caption": ""},
             { "src": "projects/15/geral -22.jpg", "caption": ""},
