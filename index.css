@@ -84,6 +84,33 @@ body.lightbox-open {
     overflow: hidden;
 }
 
+/* Top-right mark, aligned with the top of the text-left menu column (same 2em padding). */
+.project-corner-pixel {
+    display: none;
+    position: fixed;
+    top: 10em;
+    left: 5em;
+    width: 2.5em;
+    z-index: 1001;
+}
+
+.project-corner-pixel img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+body.project-open .project-corner-pixel {
+    display: block;
+}
+
+@media (max-width: 880px) {
+    .project-corner-pixel,
+    body.project-open .project-corner-pixel {
+        display: none;
+    }
+}
+
 .containerone {
     position: relative;
     display: flex;

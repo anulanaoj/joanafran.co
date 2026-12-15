@@ -707,7 +707,7 @@ window.projectConfig = {
            "description": "<br><br>This work was produced with the financial assistance of the European Union. The views expressed herein can in no way be taken to reflect the official opinion of the European Union.",
           "descriptionAlignLeft": true,
           "media": [
-            { "src": "projects/15/Logo_horizontal_black.png", "caption": "", "width": "20%", "lightbox": false }
+            { "src": "projects/15/Logo_horizontal_black.png", "caption": "", "width": "8em", "lightbox": false }
           ]
         }
 

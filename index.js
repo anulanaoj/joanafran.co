@@ -1007,6 +1007,21 @@ function setupHomeReset() {
 	});
 }
 
+function setupProjectPixel() {
+	const syncProjectOpenClass = () => {
+		const isProjectOpen = Boolean(document.querySelector('.project-container.active'));
+		if (document.body.classList.contains('project-open') !== isProjectOpen) {
+			document.body.classList.toggle('project-open', isProjectOpen);
+		}
+	};
+
+	const observer = new MutationObserver(syncProjectOpenClass);
+	document.querySelectorAll('.containertwo').forEach((container) => {
+		observer.observe(container, { attributes: true, attributeFilter: ['class'] });
+	});
+	syncProjectOpenClass();
+}
+
 setupSectionToggles();
 setupImageLightbox();
 initializeProjectRendering().then(openProjectFromHash);
@@ -1015,3 +1030,4 @@ setupCvToggle();
 setupArchiveMenu();
 setupNewsletterToggle();
 setupHomeReset();
+setupProjectPixel();
