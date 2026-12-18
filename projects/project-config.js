@@ -16,16 +16,6 @@ window.projectConfig = {
           ]
         },
         {
-          "label": "2022, são miguel",
-          "type": "single",
-          "media": [
-            {
-              "src": "projects/1/smiguel/setecidades.jpg",
-              "caption": ""
-            }
-          ]
-        },
-        {
           "label": "2021, graciosa",
           "type": "single",
           "media": [
