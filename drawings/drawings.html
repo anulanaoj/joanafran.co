@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>drawings</title>
+        <link rel="stylesheet" href="drawings.css">
+         <link rel="icon" href="icon.png" type="image/png">
+</head>
+<body>
+    <header>
+        <h2>you may choose one ill send it to you, <br> </h2>
+    </header>
+    <main>
+        <section class="container">
+            <h1 class="section-title" role="button" tabindex="0" aria-expanded="true">drawings</h1>
+            <div class="section-body">
+                <div class="section-inner">
+                    <p id="status">Loading…</p>
+                    <div class="drawing-grid" id="drawing-grid"></div>
+                </div>
+            </div>
+        </section>
+        <section class="container">
+            <h1 class="section-title" role="button" tabindex="0" aria-expanded="true">sequence books</h1>
+            <div class="section-body">
+                <div class="section-inner">
+                    <div class="drawing-grid" id="sequence-grid"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+        <button type="button" class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Previous">&lt;</button>
+        <button type="button" class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Next">&gt;</button>
+        <img class="lightbox-img" id="lightbox-img" alt="">
+    </div>
+
+    <div class="info-panel" id="info-panel" hidden>
+        <button type="button" class="info-close" id="info-close" aria-label="Close">×</button>
+        <dl>
+            <dt>Size</dt><dd id="info-size"></dd>
+            <dt>Material</dt><dd id="info-material"></dd>
+            <dt>Date</dt><dd id="info-date"></dd>
+            <dt>File</dt><dd id="info-file"></dd>
+        </dl>
+    </div>
+
+    <script src="drawings-data.js" defer></script>
+    <script src="../sequence_books/sequence-books-data.js" defer></script>
+    <script src="drawings.js" defer></script>
+</body>
+</html>
